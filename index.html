@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Smart Window Automation System - AV Book</title>
+  <title>Smart LPG Gas Detection System - Team Mechspire</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
     body {
       font-family: 'Inter', sans-serif;
-      background: linear-gradient(to bottom right, #eef2ff, #f8fafc);
+      /* Gradient matches the "Safety/Alert" theme */
+      background: linear-gradient(to bottom right, #fff7ed, #ffedd5);
     }
 
     .container {
@@ -48,32 +49,34 @@
 <body class="p-4 sm:p-8 flex items-center justify-center min-h-screen">
   <div class="container max-w-4xl mx-auto p-6 sm:p-10 my-8">
     
-    <!-- Header -->
     <header class="text-center mb-8">
-      <!-- Logo -->
       <div class="flex justify-center mb-4">
-        <img src="logo.png" alt="Project Logo" class="h-20 w-20 rounded-full shadow-md border-2 border-indigo-200">
+        <div class="h-20 w-20 rounded-full shadow-md border-2 border-orange-200 bg-orange-100 flex items-center justify-center text-3xl">
+          📡
+        </div>
       </div>
 
-      <h1 class="text-4xl sm:text-5xl font-bold text-indigo-700 mb-2 tracking-tight">
-        Smart Window Automation System
+      <h1 class="text-3xl sm:text-5xl font-bold text-orange-700 mb-2 tracking-tight">
+        Smart LPG Gas Detection System
       </h1>
-      <p class="text-xl sm:text-2xl text-gray-600 font-medium">
-        An Interactive Audio-Visual Journey
+      <p class="text-lg sm:text-xl text-gray-600 font-medium">
+        Intelligent Safety & Instant Alerts
+      </p>
+      <p class="text-sm font-bold text-orange-500 mt-1 uppercase tracking-widest">
+        Project By: Team Mechspire
       </p>
 
       <div class="mt-8 flex justify-center">
         <button id="playAudioBtn"
-          class="px-6 py-3 bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-semibold rounded-full shadow-lg hover:from-indigo-600 hover:to-purple-700 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 flex items-center">
-          <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-            xmlns="http://www.w3.org/2000/svg">
+          class="px-6 py-3 bg-gradient-to-r from-orange-500 to-red-600 text-white font-semibold rounded-full shadow-lg hover:from-orange-600 hover:to-red-700 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 flex items-center">
+          <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
               d="M14.752 11.168l-3.197-2.132A1 1 0 0010 8.832v6.336a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z">
             </path>
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
               d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
           </svg>
-          Play and Synchronize
+          Start Presentation
         </button>
       </div>
 
@@ -84,95 +87,96 @@
       </div>
     </header>
 
-    <!-- Main Pages -->
     <main id="pages-container" class="mt-10 space-y-8">
+      
       <section id="page1" class="page-content">
-        <h2
-          class="text-2xl sm:text-3xl font-bold text-indigo-800 mb-4 pb-2 border-b-4 border-indigo-400 inline-block">
-          Page 1: Foundational Research
+        <h2 class="text-2xl sm:text-3xl font-bold text-orange-800 mb-4 pb-2 border-b-4 border-orange-400 inline-block">
+          Page 1: The Safety Mission
         </h2>
-        <div class="bg-indigo-50 rounded-xl p-6 shadow-inner">
+        <div class="bg-orange-50 rounded-xl p-6 shadow-inner">
           <p class="text-gray-700 leading-relaxed text-lg">
-            Our project began with a deep dive into the theoretical underpinnings of Cyber-Physical Systems (CPS).
-            We prepared a comprehensive audio-visual presentation to explain how CPS integrates computation, networking, and
-            physical processes. This foundational step was crucial for ensuring a robust and intelligent design.
+            Traditional home environments are often blind to internal dangers. 
+            Accidental LPG gas leaks pose a silent and immediate threat of fire or explosion, often detected too late. 
+            Our mission is critical safety: identifying these threats before they become disasters.
           </p>
         </div>
       </section>
 
       <section id="page2" class="page-content">
-        <h2
-          class="text-2xl sm:text-3xl font-bold text-teal-800 mb-4 pb-2 border-b-4 border-teal-400 inline-block">
-          Page 2: Project Teaser
+        <h2 class="text-2xl sm:text-3xl font-bold text-red-800 mb-4 pb-2 border-b-4 border-red-400 inline-block">
+          Page 2: 24/7 Digital Guardian
         </h2>
-        <div class="bg-teal-50 rounded-xl p-6 shadow-inner">
+        <div class="bg-red-50 rounded-xl p-6 shadow-inner">
           <p class="text-gray-700 leading-relaxed text-lg">
-            Following our initial research, we produced a short teaser to generate excitement and give a sneak peek of our
-            project's vision. The teaser served as a powerful tool to communicate the system's key features and benefits in
-            a concise and engaging format.
+            We developed a <strong>Cyber-Physical System (CPS)</strong> that acts as a 24/7 guardian. 
+            Unlike basic alarms, our system doesn't just make noise—it uses high-sensitivity sensors to detect leaks and 
+            <strong>instantly sends critical alerts to the user's phone</strong> via SMS or App notifications.
           </p>
         </div>
       </section>
 
       <section id="page3" class="page-content">
-        <h2
-          class="text-2xl sm:text-3xl font-bold text-purple-800 mb-4 pb-2 border-b-4 border-purple-400 inline-block">
-          Page 3: Detailed Project Report
+        <h2 class="text-2xl sm:text-3xl font-bold text-blue-800 mb-4 pb-2 border-b-4 border-blue-400 inline-block">
+          Page 3: How It Works
         </h2>
-        <div class="bg-purple-50 rounded-xl p-6 shadow-inner">
+        <div class="bg-blue-50 rounded-xl p-6 shadow-inner">
           <p class="text-gray-700 leading-relaxed text-lg">
-            A thorough report was compiled to formalize our project's details. This document includes a comprehensive overview
-            of our methodology, outlining the step-by-step plan for development, cost analysis, and components list.
+            The system architecture is modular. The <strong>LPG Gas Sensor</strong> inputs data into the <strong>CPS Core (ESP32)</strong>. 
+            The processor analyzes the data and triggers two actions: 
+            1. A local audible alarm via the buzzer. 
+            2. A remote alert via Wi-Fi/GSM to the user's mobile device.
           </p>
         </div>
       </section>
 
       <section id="page4" class="page-content">
-        <h2
-          class="text-2xl sm:text-3xl font-bold text-rose-800 mb-4 pb-2 border-b-4 border-rose-400 inline-block">
-          Page 4: Component Procurement
+        <h2 class="text-2xl sm:text-3xl font-bold text-emerald-800 mb-4 pb-2 border-b-4 border-emerald-400 inline-block">
+          Page 4: The Hardware
         </h2>
-        <div class="bg-rose-50 rounded-xl p-6 shadow-inner">
+        <div class="bg-emerald-50 rounded-xl p-6 shadow-inner">
           <p class="text-gray-700 leading-relaxed text-lg">
-            With the report complete, we moved to the critical phase of acquiring the necessary hardware. We are happy to
-            report that all components required for the smart window automation system have been successfully ordered.
+            Our system is built on robust, low-power components:
+            <ul class="list-disc list-inside mt-3 space-y-1 font-semibold text-gray-800">
+                <li><strong>ESP32:</strong> The processing unit with built-in Wi-Fi/Bluetooth capabilities.</li>
+                <li><strong>MQ Series Sensor:</strong> For high-sensitivity gas detection.</li>
+                <li><strong>Active Buzzer:</strong> For immediate local alerts.</li>
+            </ul>
           </p>
         </div>
       </section>
 
       <section id="page5" class="page-content">
-        <h2
-          class="text-2xl sm:text-3xl font-bold text-gray-800 mb-4 pb-2 border-b-4 border-gray-400 inline-block">
-          Page 5: Next Steps
+        <h2 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-4 pb-2 border-b-4 border-gray-400 inline-block">
+          Page 5: Team Mechspire
         </h2>
         <div class="bg-gray-100 rounded-xl p-6 shadow-inner text-center">
           <p class="text-gray-700 leading-relaxed text-lg">
-            Our focus will now shift to assembling the components, coding the automation logic, and rigorously testing
-            the system to ensure its reliability and performance.
+            We are proud to announce that the project is <strong>Completed</strong>. 
+            The system has been built, tested, and is ready for demonstration. 
+            Team Mechspire has successfully created a scalable solution for modern home safety.
           </p>
         </div>
       </section>
     </main>
 
-    <!-- Footer -->
     <footer class="mt-12 text-center text-gray-500 text-sm border-t pt-6">
-      © 2025 Smart Window Automation Team | Designed with ❤️ using Tailwind CSS
+      © 2025 Team Mechspire | Smart LPG Detection System
     </footer>
   </div>
 
-  <!-- Synchronization Script -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const playButton = document.getElementById('playAudioBtn');
       const audioPlayerContainer = document.getElementById('audioPlayerContainer');
       const audioPlayer = document.getElementById('audioPlayer');
 
+      
       const syncData = [
-        { id: 'page1', time: 0 },
-        { id: 'page2', time: 29 },
-        { id: 'page3', time: 52 },
-        { id: 'page4', time: 78 },
-        { id: 'page5', time: 101 }
+        { id: 'page1', time: 0 },   // Start of Page 1
+        { id: 'page2', time: 21 },  // Update this time!
+        { id: 'page3', time: 42 },  // Update this time!
+        { id: 'page4', time: 70 },  // Update this time!
+        { id: 'page5', time: 88 }  // Update this time!
       ];
 
       const allPages = document.querySelectorAll('.page-content');
